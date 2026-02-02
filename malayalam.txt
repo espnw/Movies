@@ -2,3 +2,8 @@
 name : Lokha
 director : Dominic Arun
 year : 2025
+
+2.
+name : Thudarum
+director : Tharun Moorthy
+year : 2025
